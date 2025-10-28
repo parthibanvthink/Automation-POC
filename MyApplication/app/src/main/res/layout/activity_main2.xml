@@ -42,6 +42,15 @@
         android:enabled="false"
         android:layout_marginBottom="16dp" />
 
+
+    <Button
+        android:id="@+id/pickFile"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Upload Excel File"
+        android:enabled="false"
+        android:layout_marginBottom="16dp" />
+
     <TextView
         android:id="@+id/statusTextView"
         android:layout_width="wrap_content"
